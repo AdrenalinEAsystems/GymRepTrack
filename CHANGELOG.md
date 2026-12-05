@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.44 — 2026-12-05
+
+Drop sets now have their own ✓ button: tick it straight away, the weight is suggested automatically (−30%), and the drop set counts towards progress. Cardio minutes now default to your last session (or the program target if it's your first time).
+
 ## v1.43.1 — 2026-11-26
 
 Small fixes: bodyweight exercises now show reps in Progress (no kg or 1RM), Hevy/Strong imports keep pounds (lb), and re-importing late-evening workouts no longer creates duplicates.
