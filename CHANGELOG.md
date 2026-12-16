@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.45 — 2026-12-16
+
+🤖 You can now build your program with AI: in Program tap "🤖 AI", copy the instructions into ChatGPT, Claude or Gemini together with your program (text or photo) and paste the answer back – the program is created automatically. Also: the rest alert after an exercise's last set now names the next exercise, and no rest starts before a drop set or after the final set.
+
 ## v1.44 — 2026-12-05
 
 Drop sets now have their own ✓ button: tick it straight away, the weight is suggested automatically (−30%), and the drop set counts towards progress. Cardio minutes now default to your last session (or the program target if it's your first time).
