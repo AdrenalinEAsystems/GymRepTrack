@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.47 — 2026-12-18
+
+More reliable sync between phones, better AI program recognition, “Cancel workout” also clears the drop set, the bot no longer sends a rest alert after you finish, plus other fixes.
+
 ## v1.46 — 2026-12-18
 
 New setting "Rest between exercises": after an exercise's last set you get 2 min before the next exercise (choose 1 min, 1:30, 3 min, enter your own time in seconds, or turn it off). Between sets of the same exercise the exercise's own rest is used, as before.
