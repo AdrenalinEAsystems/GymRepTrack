@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.46 — 2026-12-18
+
+New setting "Rest between exercises": after an exercise's last set you get 2 min before the next exercise (choose 1 min, 1:30, 3 min, enter your own time in seconds, or turn it off). Between sets of the same exercise the exercise's own rest is used, as before.
+
 ## v1.45 — 2026-12-16
 
 🤖 You can now build your program with AI: in Program tap "🤖 AI", copy the instructions into ChatGPT, Claude or Gemini together with your program (text or photo) and paste the answer back – the program is created automatically. Also: the rest alert after an exercise's last set now names the next exercise, and no rest starts before a drop set or after the final set.
