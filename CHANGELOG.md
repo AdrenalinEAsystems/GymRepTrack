@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.48 — 2026-12-18
+
+More reliable sync between phones; an unfinished workout can be saved with its own date or cancelled; 0 s rest means no timer; “try adding weight” only after you hit the target reps; weighted bodyweight exercises are charted in kg; restoring a backup now replaces history on all phones; many small fixes.
+
 ## v1.47 — 2026-12-18
 
 More reliable sync between phones, better AI program recognition, “Cancel workout” also clears the drop set, the bot no longer sends a rest alert after you finish, plus other fixes.
