@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.49 — 2026-12-20
+
+Until you log your own workouts, History and Progress show an example so you see what you get; simpler program creation with AI; “Invite a friend” plus links to the bot and news in Settings; small improvements.
+
 ## v1.48 — 2026-12-18
 
 More reliable sync between phones; an unfinished workout can be saved with its own date or cancelled; 0 s rest means no timer; “try adding weight” only after you hit the target reps; weighted bodyweight exercises are charted in kg; restoring a backup now replaces history on all phones; many small fixes.
