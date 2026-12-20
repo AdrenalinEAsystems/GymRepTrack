@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.50 — 2026-12-20
+
+Example Push / Pull / Legs program in one tap – try a workout right away; small text improvements.
+
 ## v1.49 — 2026-12-20
 
 Until you log your own workouts, History and Progress show an example so you see what you get; simpler program creation with AI; “Invite a friend” plus links to the bot and news in Settings; small improvements.
