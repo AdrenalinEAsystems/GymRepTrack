@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.52 — 2026-12-22
+
+Ticked sets and program edits no longer get lost when you use several devices; a forgotten workout is saved separately with its real date; switching kg to lb also converts weights you already entered; restoring a backup can merge your history; clearer numbers in the light theme and a tidier layout on small screens; new /delete command in the bot removes your data from the server.
+
 ## v1.51 — 2026-12-22
 
 The end-of-rest signal now works offline too while the app is open; more reliable sync between phones; an unfinished workout no longer gets lost – you can save it later; clearer progress chart with a separate reps view; up to 10 sets per exercise.
