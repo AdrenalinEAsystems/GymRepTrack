@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.51 — 2026-12-22
+
+The end-of-rest signal now works offline too while the app is open; more reliable sync between phones; an unfinished workout no longer gets lost – you can save it later; clearer progress chart with a separate reps view; up to 10 sets per exercise.
+
 ## v1.50 — 2026-12-20
 
 Example Push / Pull / Legs program in one tap – try a workout right away; small text improvements.
