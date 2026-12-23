@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.53 — 2026-12-23
+
+On several devices, your program, settings and workout are merged far more reliably, and changes made elsewhere show up as soon as you return to the app; two exercises with the same name in one day each show their own previous weights; bodyweight exercises get records for more reps with added weight too; the “go heavier” tip notices when you already lifted more; history shows the full exercise name and every drop set; imported pounds stay pounds; rest times are read more accurately when creating a program with AI.
+
 ## v1.52 — 2026-12-22
 
 Ticked sets and program edits no longer get lost when you use several devices; a forgotten workout is saved separately with its real date; switching kg to lb also converts weights you already entered; restoring a backup can merge your history; clearer numbers in the light theme and a tidier layout on small screens; new /delete command in the bot removes your data from the server.
