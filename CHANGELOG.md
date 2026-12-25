@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.55 — 2026-12-25
+
+Machine taken? The ⇄ button next to an exercise lets you do a different one today – with its own weights and records, while your program stays the same; the app opens on the next day of your program; saved workouts can be edited; bodyweight reps are shown next to the tonnage; if you forget the weight, the app reminds you to enter it
+
 ## v1.54 — 2026-12-25
 
 Fixed a rare bug that could make a workout disappear from history; workouts reach your other phone more reliably; when you finish a workout, the app reminds you of sets you filled in but did not tick and lets you count them; no more hints to add weight after a long break; the app opens more reliably and uses less battery during rest; a short privacy summary in Settings; clearer button names
