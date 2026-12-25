@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.54 — 2026-12-25
+
+Fixed a rare bug that could make a workout disappear from history; workouts reach your other phone more reliably; when you finish a workout, the app reminds you of sets you filled in but did not tick and lets you count them; no more hints to add weight after a long break; the app opens more reliably and uses less battery during rest; a short privacy summary in Settings; clearer button names
+
 ## v1.53 — 2026-12-23
 
 On several devices, your program, settings and workout are merged far more reliably, and changes made elsewhere show up as soon as you return to the app; two exercises with the same name in one day each show their own previous weights; bodyweight exercises get records for more reps with added weight too; the “go heavier” tip notices when you already lifted more; history shows the full exercise name and every drop set; imported pounds stay pounds; rest times are read more accurately when creating a program with AI.
